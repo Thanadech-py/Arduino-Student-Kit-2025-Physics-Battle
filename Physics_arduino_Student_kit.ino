@@ -46,8 +46,8 @@ void Projectiles(float distance) {
 
   if (velocity <= 0) return;
 
-  float val = (g * distance) / pow(velocity, 2);
-  
+  float val = (g * distance) / velocity * velocity;
+
   float theta = asin(val) * 180 / PI / 2;
 
   Serial.print("Projectile angle = ");
